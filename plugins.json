@@ -1938,6 +1938,27 @@
         "name": "PornWatch"
     },
     {
+        "fileHash": "sha256-54d2ac7a7cc3020da2bde7acc5179560c3614f6da40914ed8a43596c7a20d7d2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+        "fileSize": 11473,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "BetbetMiro"
+        ],
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "Pusatfilm",
+        "description": "PusatFilm - Streaming Movie and TV Series",
+        "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Pusatfilm.cs3",
+        "name": "Pusatfilm"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=http://178.62.98.100&sz=%size%",
         "fileHash": "sha256-adb14bc579401f37837d75460c5ca5869166856164347c5abce0589b7e75ba27",
         "apiVersion": 1,
