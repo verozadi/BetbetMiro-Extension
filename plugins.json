@@ -2321,10 +2321,10 @@
     },
     {
         "iconUrl": "https://www.youtube.com/s/desktop/711fd789/img/logos/favicon_144x144.png",
-        "fileHash": "sha256-8ceffdd3ae59cc46a0f863cb66ac19a43f09acd81f70532c0d7c3f123311d1f9",
+        "fileHash": "sha256-42571d2d3a448c7beabc8b5d570208c3c273cc018940260e706c10a32901e63e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
-        "fileSize": 40359,
+        "fileSize": 34223,
         "status": 1,
         "authors": [
             "BetbetMiro"
