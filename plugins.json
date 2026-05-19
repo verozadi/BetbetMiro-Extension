@@ -808,6 +808,28 @@
         "name": "FreeUsePorn"
     },
     {
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://gojodesu.com&size=%size%",
+        "fileHash": "sha256-3394e5bf61e557271115fdd91c8fc982246324efa5f8e1fa29bfe10175d2091f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+        "fileSize": 11967,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "BetbetMiro"
+        ],
+        "tvTypes": [
+            "AnimeMovie",
+            "OVA",
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "Gojodesu",
+        "description": "Gojodesu - Anime Streaming Site",
+        "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Gojodesu.cs3",
+        "name": "Gojodesu"
+    },
+    {
         "iconUrl": "https://cloudstream.zvlz.my.id/icon/gomunime.png",
         "fileHash": "sha256-5abcfd01b38bdc9389b7a4e1f34a7c7b1893247021f7ac77184aa3e38657aaf2",
         "apiVersion": 1,
