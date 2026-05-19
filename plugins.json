@@ -1413,6 +1413,28 @@
         "name": "Melolo"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=http://139.59.189.160&sz=%size%",
+        "fileHash": "sha256-b2bdcbf07f664bc7420b8fa449cd1f9271eec64aae988331c0e293b22f2f67e2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
+        "fileSize": 18265,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "BetbetMiro"
+        ],
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 10,
+        "internalName": "Melongmovie",
+        "description": "Melongmovie - Official Project by BetbetMiro",
+        "url": "https://raw.githubusercontent.com/sad25kag/BetbetMiro-Extension/builds/Melongmovie.cs3",
+        "name": "Melongmovie"
+    },
+    {
         "iconUrl": "https://missav.ws/missav/logo-square.png",
         "fileHash": "sha256-5cf7a344c83dc1c1f4b9a4c3a4ff5b85b678b37ae52f4b89bb44d5d697e0e756",
         "apiVersion": 1,
