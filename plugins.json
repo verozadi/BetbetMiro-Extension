@@ -21,10 +21,10 @@
     },
     {
         "iconUrl": "https://cloudstream.zvlz.my.id/icon/alqanime.png",
-        "fileHash": "sha256-2c58c9f042e6ab0f9dc63665d130ad5b9737e2976efd05908004972af7772797",
+        "fileHash": "sha256-688f263d04331cc8929dcd77711b2b54fbcb001cac914a51758c50362e0b02ee",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/BetbetMiro-Extension",
-        "fileSize": 11322,
+        "fileSize": 31415,
         "status": 1,
         "language": "id",
         "authors": [
